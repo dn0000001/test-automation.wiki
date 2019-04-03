@@ -4,10 +4,10 @@
 1)  Manually create the XML if class is simple<BR>
 2)  Skip the recursive objects<BR>
 
-**Example of class with recursive objects:**  com.ebay.ecg.api.spec.v1.schema.ad.Ad<BR>
+**Example of class with recursive objects:**  Ad<BR>
 **Issues with Ad:**  PropertyGroup is recursive.  Ad has PriceOptions & ExtendedInfo.  PriceOptions has list of PropertyGroup.  ExtendedInfo has list of PropertyGroup.<BR>
 **Solution for Ad class:**<BR>
-`public class SearchAdsDO extends CapiDomainObject {`<BR>
+`public class SearchAdsDO extends DomainObject {`<BR>
 &nbsp;&nbsp;`RequestParameters request;`<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;`@MetaData({`<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`@Data(fieldClass = Ad.class, fieldName = "extendedInfo", skip = true),`<BR>
