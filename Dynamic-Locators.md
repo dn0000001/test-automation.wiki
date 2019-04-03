@@ -8,7 +8,7 @@ The solution to this problem is to use the DynamicElementLocator to find the ele
  `*/`<BR>
 `public class ContainerPage extends PageObject {`<BR>
 &nbsp;&nbsp;`Map<String, String> substitutions;`<BR><BR>
-&nbsp;&nbsp;`@FindBy(css = ".icas--ads-overview.table [data-item-row]:nth-of-type(${POSITION})")`<BR>
+&nbsp;&nbsp;`@FindBy(css = ".overview.table [data-item-row]:nth-of-type(${POSITION})")`<BR>
 &nbsp;&nbsp;`WebComponent coreContainer;`<BR><BR>
 &nbsp;&nbsp;`/**`<BR>
 &nbsp;&nbsp;`* Initialize page for dynamic locators`<BR>
@@ -34,7 +34,7 @@ The solution to this problem is to use the DynamicElementLocator to find the ele
 &nbsp;&nbsp;`}`<BR><BR>
 `public class TestPage extends PageObject {`<BR>
 &nbsp;&nbsp;`@XStreamOmitField`<BR>
-&nbsp;&nbsp;`@FindBy(css = ".icas--ads-overview.table [data-item-row]")`<BR>
+&nbsp;&nbsp;`@FindBy(css = ".overview.table [data-item-row]")`<BR>
 &nbsp;&nbsp;`private List<WebElement> rowContainers;`<BR><BR>
 &nbsp;&nbsp;`...`<BR>
 &nbsp;&nbsp;`...`<BR>
