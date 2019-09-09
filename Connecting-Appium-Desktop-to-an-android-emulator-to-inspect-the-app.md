@@ -29,3 +29,4 @@
 
 ### Notes
 1. It will be necessary to allow installs from untrusted sources.
+1. It is also possible to get the appPackage & appActivity from Appium Desktop
