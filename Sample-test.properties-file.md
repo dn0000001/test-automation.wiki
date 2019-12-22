@@ -1,6 +1,7 @@
 Sample test.properties file:
 ```
 app.environment=QA
+app.environment.target=QA
 
 # Applicaton URLs
 app.url=http://www.truenorthhockey.com/
@@ -38,7 +39,7 @@ webdriver.browser.type=FIREFOX
 #webdriver.browser.type=IE
 #webdriver.browser.type=CHROME
 
-webdriver.browser.platform=
+#webdriver.browser.platform=ANY
 #webdriver.browser.version=
 #webdriver.extra.capabilities=
 webdriver.http.proxy=
@@ -58,6 +59,7 @@ user.agent=
 
 timeout.page=10
 timeout.element=10
+timeout.negative=3
 
 report.folder=
 report.show=true
