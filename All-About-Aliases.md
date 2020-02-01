@@ -19,3 +19,8 @@ In the framework, we have a some aliases that are predefined.  (You can find the
 As aliases are global, if your test is using multiple test data files, then it may be possible to have duplicate aliases.  It is recommended to manually ensure you do not have an duplicates.  The reason for this is it may not be clear what the correct value should be.  This could lead to the test failing and it being difficult to determine why.
 
 If you do **NOT** follow the recommendations and there are duplicate aliases, then **the load order of the test data is important**.  The last loaded test data file will set the alias values in the test which will determined by your code to load the test data files.
+
+### Jex Expressions
+When the aliases are defined, Jexl Expressions are supported.  A Jexl Expression must start with `${` and end with `}` where everything in between is evaluated as a Jexl Expression.
+
+Jexl Expressions can be used to evaluate anything that is accessible when the data is loaded.  Page Objects or Domain Objects and expose variables for use in the evaluation.  However, you cannot evaluate expressions that use Selenium because most likely you are at a blank page as navigation to the initial page has not occurred.
