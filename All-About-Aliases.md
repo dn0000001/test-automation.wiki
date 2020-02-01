@@ -7,4 +7,15 @@ on the current run-time value.
 
 For API tests, aliases are only resolved once upon loading the resource.  So, this is mainly to make the test data more maintainable.  
 
-An example of this is if you need to generate certain dynamic data at runtime like the current date.
+An example of this is if you need to generate certain dynamic data at run-time like the current date.
+
+### Scope of Aliases
+When you create an alias it has a global scope for the test.  Due to the global scope, this applies even to aliases created in other test data files used in the test.  So, this means test data file A can create an alias that is referenced in test data file B as long as they are loaded together in the test.
+
+### Domain Level Aliases
+In the framework, we have a some aliases that are predefined.  (You can find them in the Global Aliases xml that is attached to the Allure Report.)
+
+### Duplicate Aliases
+As aliases are global, if your test is using multiple test data files, then it may be possible to have duplicate aliases.  It is recommended to manually ensure you do not have an duplicates.  The reason for this is it may not be clear what the correct value should be.  This could lead to the test failing and it being difficult to determine why.
+
+If you do **NOT** follow the recommendations and there are duplicate aliases, then **the load order of the test data is important**.  The last loaded test data file will set the alias values in the test which will determined by your code to load the test data files.
