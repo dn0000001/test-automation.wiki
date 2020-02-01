@@ -20,7 +20,7 @@ As aliases are global, if your test is using multiple test data files, then it m
 
 If you do **NOT** follow the recommendations and there are duplicate aliases, then **the load order of the test data is important**.  The last loaded test data file will set the alias values in the test which will determined by your code to load the test data files.
 
-### Jex Expressions
+### Jexl Expressions
 When the aliases are defined, Jexl Expressions are supported.  A Jexl Expression must start with `${` and end with `}` where everything in between is evaluated as a Jexl Expression.
 
 Jexl Expressions can be used to evaluate anything that is accessible when the data is loaded.  Page Objects or Domain Objects and expose variables for use in the evaluation.  However, you cannot evaluate expressions that use Selenium because most likely you are at a blank page as navigation to the initial page has not occurred.
