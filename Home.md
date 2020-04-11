@@ -3,7 +3,7 @@ Welcome to the test-automation wiki!
 [A good framework overview and explanation](https://github.com/braimanm/selenium-uitaf) as this framework is more or less based on the same principals and uses some of the same libraries.
 
 ### IntelliJ Run Configuration
-This IntelliJ Run Configuration reads the configuration test.properties to determine the suite of tests to run (and the other configurations.)  
+This IntelliJ Run Configuration reads the configuration test.properties to determine the suite of tests to run (and the other configurations.)  See [TestProperties.java](https://github.com/dn0000001/test-automation/blob/master/taf/src/main/java/com/taf/automation/ui/support/TestProperties.java) for available configuration options.
 
 ![IntelliJ Run Configuration](https://user-images.githubusercontent.com/41522981/79047996-fe294200-7be7-11ea-878f-5968f106d928.jpg)
 
