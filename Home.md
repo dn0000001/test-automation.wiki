@@ -9,6 +9,8 @@ This IntelliJ Run Configuration reads the configuration test.properties to deter
 
 The most important setting is adding the maven goal of clean package.
 
+The easiest way to generate the configuration is to put a break point in RunTests.java on the first line of the main method, then run in debug mode and stop when the break point is triggered.  You can then edit the configuration that IntelliJ created.
+
 ### Appium (Android) Setup Instructions
 1. [Setting up docker with android emulator & appium](https://github.com/dn0000001/test-automation/wiki/Setting-up-docker-with-android-emulator-&-appium)
 1. [Connecting Appium Desktop to an android emulator to inspect the app](https://github.com/dn0000001/test-automation/wiki/Connecting-Appium-Desktop-to-an-android-emulator-to-inspect-the-app)
