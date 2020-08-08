@@ -85,7 +85,7 @@ app.creditcard.info=1111222233334444:5:2020:111:John Smith
 db.host=host
 db.port=1433
 db.user=dbuser
-db.password=dbP@ssW0rd
+db.password=Q27p7DXgP2AzDxxBDw/E0g==
 
 axe.on=false
 axe.violations.only.log=true
