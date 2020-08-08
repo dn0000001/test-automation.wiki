@@ -65,6 +65,8 @@ report.folder=
 report.show=true
 report.its.pattern=https://jira.test.com/browse/%s
 
+test.env=data/ui/sample-environment.xml:dev
+
 test.suites=suites/UnversionedTests.xml
 #suites/UnversionedTests.xml
 #suites/api/ApiSuite.xml
