@@ -2,7 +2,10 @@ Sometimes you may only know part of a locator at compile time and it is only at 
 
 The solution to this problem is to use the DynamicElementLocator to find the elements.  This allows you to have aliases in your locators which you can initialize at runtime such that you do not need to ensure that the 'core' element is not stale.
 
-**Example:**<BR>
+**Examples:**<BR>
+1. See [HerokuappRow](https://github.com/dn0000001/test-automation/blob/master/automation-tests/src/main/java/com/automation/common/ui/app/pageObjects/HerokuappRow.java) which models a row in a table
+1. See [HerokuappRowTable1](https://github.com/dn0000001/test-automation/blob/master/automation-tests/src/main/java/com/automation/common/ui/app/pageObjects/HerokuappRowTable1.java) which models a row in a table
+1. Another example:<BR>
 `/**`<BR>
  `* Container page that uses dynamic locators`<BR>
  `*/`<BR>
