@@ -196,6 +196,8 @@ protected Map<String, String> getSubstitutions() {
 }
 ```
 
+See [page](https://github.com/dn0000001/test-automation/wiki/How-to-map-columns-to-positions-in-tables-that-the-columns-cannot-be-uniquely-identified) for further explanation.
+
 ### Handling tables in which a single locator cannot be constructed to get only the rows
 By default, the method **getIncludePredicate** includes all rows found by the locator.  By overriding this method, you can control the rows that are included.
 ```
