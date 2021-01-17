@@ -67,7 +67,7 @@ report.its.pattern=https://jira.test.com/browse/%s
 
 test.env=data/ui/sample-environment.xml:dev
 
-test.suites=suites/UnversionedTests.xml
+test.suites=suites/FrameworkSmokeTestSuite.xml
 #suites/UnversionedTests.xml
 #suites/api/ApiSuite.xml
 #suites/api/ApiSuite_PROD.xml
