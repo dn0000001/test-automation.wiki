@@ -41,9 +41,14 @@ AssertJUtil.assertThat(actualObject).as("Object match").isEqualToIgnoringNullFie
 
 Aggregation of failures
 ```
+// For aggregation
 CustomSoftAssertions softly = new CustomSoftAssertions();
-softly.assertThat("aaa").isNull();
-softly.assertThat("bbb").isEqualTo("ccc");
+
+// Perform any assertions to be aggregated
+softly.assertThat("").as("value is null").isNull();
+softly.assertThat(100).as("another check").isEqualTo(99);
+
+// Trigger any assertion failures when complete
 softly.assertAll();
 ```
 
