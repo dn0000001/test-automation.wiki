@@ -45,7 +45,6 @@ CustomSoftAssertions softly = new CustomSoftAssertions();
 softly.assertThat("aaa").isNull();
 softly.assertThat("bbb").isEqualTo("ccc");
 softly.assertAll();
-softly.assertAll();
 ```
 
 When there is no "not" assertion that you want to do, then the following is a workaround
