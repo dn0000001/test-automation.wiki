@@ -1,4 +1,4 @@
-JDK8 is mainly the supported JDK and tested against.
+**JDK8** is the mainly supported JDK and tested against.
 
 ### JDK16
 JDK16 was tested to see if it can be supported.  There are some libraries that need to be updated to at least compile using JDK16.  The [PR#326](https://github.com/dn0000001/test-automation/pull/326) fixed the compile issues.
