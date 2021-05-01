@@ -50,3 +50,20 @@ This is application configuration runs all the tests (without building anything.
 
 ![004-run-tests-no-maven](https://user-images.githubusercontent.com/16737173/116792465-bb563880-aa8e-11eb-9a01-e002b16612ef.jpg)
 
+## Usage of the configurations
+### Only automation-tests module code changes
+Run the configurations in order:
+1. Weave Tests Only
+1. RunTests - No Maven
+
+### TAF module code changes - Fast Way
+Run the configurations in order:
+1. TAF Only
+1. Weave Tests Only
+1. RunTests - No Maven
+
+### TAF module code changes - Slow Way (but ensures no issues)
+Run the configurations in order:
+1. App Install
+1. RunTests - No Maven
+
