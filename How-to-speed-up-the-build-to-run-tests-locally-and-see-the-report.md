@@ -7,11 +7,12 @@ Needs to have been run previously to ensure dependencies are available in your l
 ***
 
 **Working Directory:**  /workspace/test-automation<BR>
-**Command Line:**  clean package install
+**Command Line:**  clean install
 <BR>
 ***
 
 ![001-app-install](https://user-images.githubusercontent.com/16737173/116792401-57337480-aa8e-11eb-815e-eed46009df0a.jpg)
+<BR>**Note**:  The screenshot has package which was found to be redundant and it was removed.
 
 ### TAF Only
 Any changes to TAF and run this (or App Install)
@@ -19,11 +20,12 @@ Any changes to TAF and run this (or App Install)
 ***
 
 **Working Directory:**  /workspace/test-automation/taf<BR>
-**Command Line:**  clean package
+**Command Line:**  clean install
 <BR>
 ***
 
 ![002-taf-only](https://user-images.githubusercontent.com/16737173/116792415-74684300-aa8e-11eb-9682-b98f29189d69.jpg)
+<BR>**Note**:  The screenshot has package which does work but to be safe it was changed to install.
 
 ### Weave Tests Only
 Needs to be run every time there are code changes to automation-tests to weave the steps for the report and create the JAR to be run.  This is assuming IntelliJ has already compiled the code which it does by default automatically on any change.
