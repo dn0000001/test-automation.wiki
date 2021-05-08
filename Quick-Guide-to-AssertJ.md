@@ -59,4 +59,6 @@ softly.assertExpectedFailure("Assertion is supposed to fail", () -> AssertJUtil.
 
 // Trigger any assertion failures when complete
 softly.assertAll();
+
+AssertJUtil.assertExpectedFailure("Should not stop execution", () -> AssertJUtil.assertThat(25).isEqualTo(24));
 ```
