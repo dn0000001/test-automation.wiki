@@ -55,6 +55,8 @@ softly.assertAll();
 When there is no "not" assertion that you want to do, then the following is a workaround
 ```
 CustomSoftAssertions softly = new CustomSoftAssertions();
-softly.expectFailure().assertThat(5000).as("Assertion is supposed to fail").isEqualTo(400);
-softly.assertExpectedFailure();
+softly.assertExpectedFailure("Assertion is supposed to fail", () -> AssertJUtil.assertThat(5000).isEqualTo(400));
+
+// Trigger any assertion failures when complete
+softly.assertAll();
 ```
