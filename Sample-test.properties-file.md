@@ -106,4 +106,7 @@ documentation.mode=true
 #
 #browser.mob.proxy.flag=true
 #browser.mob.proxy.write.file=true
+
+# Use the CreateKeyTest generate your own key for encryption/decryption
+automation.key=INSERT_YOUR_OWN_KEY_HERE
 ```
