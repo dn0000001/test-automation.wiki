@@ -31,6 +31,9 @@ app.credentials.api=apiuser1:uElZYmSqGQNkG+QMjShxiw==
 # PROD API credentials
 app.credentials.api.prod=apiuserprod1:ZbdO5Nq8wirJu0fqHRUm4w==
 
+# WebDriverManager
+#wdm.enabled=true
+
 #GRID
 #webdriver.remote.url=http://127.0.0.1:4444/wd/hub
 #webdriver.remote.url=http://192.168.1.203:4444/wd/hub
