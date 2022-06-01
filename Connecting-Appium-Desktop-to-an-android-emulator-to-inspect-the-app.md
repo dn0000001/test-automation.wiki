@@ -1,7 +1,7 @@
 ### Prerequisites
 1. You have docker-android up and running.  (See [Setting up docker with android emulator & appium](https://github.com/dn0000001/test-automation/wiki/Setting-up-docker-with-android-emulator-&-appium))
 
-### Instructions
+### Instructions for Appium Desktop
 1)  Launch appium-desktop
 2)  Go to File > New Session Window (Ctrl + N)
 3)  It may take a few seconds for the window to load
@@ -13,6 +13,8 @@
 9)  Click Start Session
 10)  You should be the app launch in the docker container.  (This may take some time.)
 11)  You can then inspect the app
+
+**Note**:  Appium Desktop has been deprecated instead use Appium Inspector.
 
 ### Capabilities for Calculator
 `{`<BR>
